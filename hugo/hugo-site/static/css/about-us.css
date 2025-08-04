@@ -1,0 +1,21 @@
+my-hugo-theme/
+├── layouts/
+│   ├── _default/
+│   │   ├── baseof.html
+│   │   ├── single.html
+│   │   └── list.html
+│   ├── partials/
+│   │   ├── footer.html
+│   │   ├── header.html
+│   │   └── navbar.html
+│   ├── docs/
+│   │   └── index.html
+│   ├── blog/
+│   │   └── index.html
+│   └── about/
+│       └── index.html
+├── static/
+│   ├── css/
+│   ├── images/
+│   └── js/
+└── config.toml

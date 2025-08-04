@@ -1,0 +1,22 @@
+/your-hugo-site/
+├── archetypes/
+├── assets/
+├── content/
+│   ├── about.md
+│   ├── blog/
+│   │   └── blog-details.md
+│   └── docs.md
+├── layouts/
+│   ├── _default/
+│   │   ├── baseof.html
+│   │   ├── single.html
+│   │   └── list.html
+│   ├── partials/
+│   │   ├── footer.html
+│   │   └── header.html
+│   └── index.html
+├── static/
+│   ├── css/
+│   ├── images/
+│   └── js/
+└── config.toml
